@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Your Name" />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header + Navigation -->
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">🧑‍💻</span>
+        <a href="#" class="site-title">Mohamed Atheeb</a>
+      </div>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav id="nav" class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container">
+      <h1>Hi, I'm <span class="accent">Mohamed Atheeb</span></h1>
+      <p class="tagline">
+        <span id="typed"></span>
+        <span class="cursor" aria-hidden="true">|</span>
+      </p>
+      <a href="#projects" class="btn">See my work</a>
+      <a href="ATHEEB CV.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Download CV</a>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+           Hi, I’m Mohamed Atheeb, a Bachelor of Information Technology (External) undergraduate at the University of Colombo. 
+           I am passionate about technology and specialize in 
+          <strong>Networking</strong>, <strong>Linux Operating Systems</strong>, <strong>Web Development</strong>, 
+          <strong>Cybersecurity</strong>, and <strong>System Engineering</strong>. 
+          My goal is to apply my technical skills to solve real-world problems and grow as a professional in the IT industry.
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="chips">
+          <li>Web Devolop</li>
+          <li>Networking</li>
+          <li>IOT Devolop</li>
+          <li>Git & GitHub</li>
+          <li>Linux Administration</li>
+          <li>Cyber Security</li>
+          <li>System Engineering</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="images/project1.jpg" alt="Screenshot of Project 1" loading="lazy">
+            <div class="card-body">
+              <h3>Smart IoT Doorbell System</h3>
+              <p>A modern smart doorbell that integrates IoT technology to enhance home security and accessibility. It features a camera for live video streaming, motion detection, and instant photo alerts to a mobile app. Designed with accessibility in mind, it also supports features for visually and hearing-impaired users. The system is controlled via an AI Thinker ESP32-CAM module and provides a seamless, real-time monitoring experience.</p>
+              
+          </article>
+          <article class="card">
+            <img src="images/project2.jpg" alt="Screenshot of Project 2" loading="lazy">
+            <div class="card-body">
+              <h3>Online Vegetable Shop Website</h3>
+              <p>A web-based platform that allows users to browse and purchase fresh vegetables online. The website features a clean, responsive design, a product catalog with images and prices, and a simple shopping cart system. Built with HTML, CSS, and JavaScript, it demonstrates intermidiate-level e-commerce functionality and user-friendly navigation.</p>
+              
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Want to say hi? Use the form below 👇</p>
+        <form id="contact-form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Your message..." required></textarea>
+          </div>
+          <button class="btn" type="submit">Send</button>
+          <p class="form-note">This demo doesn’t send emails yet. I’ll wire it later!</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Mohamed Atheeb — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
